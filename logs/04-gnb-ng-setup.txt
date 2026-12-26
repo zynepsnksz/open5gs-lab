@@ -1,0 +1,13 @@
+Deploying component: 'ueransim-gnb'
+]0;root@2bd1ba408c4f: /UERANSIM/buildroot@2bd1ba408c4f:/UERANSIM/build# UERANSIM v3.2.6
+[2026-12-27 00:12:53.400] [sctp] [info] Trying to establish SCTP connection... (172.22.0.10:38412)
+[2026-12-27 00:12:53.402] [sctp] [info] SCTP connection established (172.22.0.10:38412)
+[2026-12-27 00:12:53.402] [sctp] [debug] SCTP association setup ascId[687]
+[2026-12-27 00:12:53.402] [ngap] [debug] Sending NG Setup Request
+[2026-12-27 00:12:53.409] [ngap] [debug] NG Setup Response received
+[2026-12-27 00:12:53.409] [ngap] [info] NG Setup procedure is successful
+[2026-12-27 00:25:56.311] [rrc] [debug] UE[1] new signal detected
+[2026-12-27 00:25:56.311] [rrc] [info] RRC Setup for UE[1]
+[2026-12-27 00:25:56.312] [ngap] [debug] Initial NAS message received from UE[1]
+[2026-12-27 00:25:56.333] [ngap] [debug] Initial Context Setup Request received
+[2026-12-27 00:25:56.556] [ngap] [info] PDU session resource(s) setup for UE[1] count[1]

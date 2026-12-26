@@ -1,1 +1,1 @@
-[32m12/26 21:41:09.202[0m: [[33mamf[0m] [1;32mINFO[0m: ngap_server() [172.22.0.10]:38412 (../src/amf/ngap-sctp.c:61)
+12/26 21:41:09.202: [amf] INFO: ngap_server() [172.22.0.10]:38412 (../src/amf/ngap-sctp.c:61)
