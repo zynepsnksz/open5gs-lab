@@ -1,0 +1,23 @@
+services:
+  nr_ue_attacker:
+    image: docker_ueransim
+    container_name: nr_ue_attacker
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /etc/localtime:/etc/localtime:ro
+    env_file:
+      - .env
+    environment:
+      - COMPONENT_NAME=ueransim-ue
+      - UE1_KI=8baf473f2f8fd09487cccbd7097c6863
+    cap_add:
+      - NET_ADMIN
+    privileged: true
+    networks:
+      - default
+networks:
+  default:
+    external: true
+    name: docker_open5gs_default
